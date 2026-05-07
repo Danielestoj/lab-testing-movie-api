@@ -52,7 +52,7 @@ app.use((err, req, res, next) => {
 })
 
 
-// Al final de index.js
+// Al final de index.js.
 if (process.env.NODE_ENV !== 'test') {
   app.listen(PORT, () => {
     console.log(`Servidor en http://localhost:${PORT}`)
